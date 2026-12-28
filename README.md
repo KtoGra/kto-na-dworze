@@ -6,12 +6,14 @@
 
 ## Polski
 
+**Otwórz na telefonie:** https://KtoGra.github.io/kto-na-dworze/
+
 Zobacz, kto jest na boisku lub placu zabaw, i zbieraj godziny na dworze.
 
 **Kto na dworze** to mapa boisk, placów zabaw, pumptracków i skateparków. Sprawdzisz na niej, gdzie ktoś teraz gra, i dołączysz, zamiast siedzieć w domu.
 
 - Znajdź miejsca w pobliżu i zobacz, w co się tam gra.
-- Sprawdź bez logowania, ile osób jest na miejscu.
+- Zobacz na mapie, ile osób jest teraz na danym boisku. Bez logowania.
 - Zaznacz „Jestem tutaj” albo daj znać, że idziesz.
 - Zbieraj godziny spędzone na dworze.
 - Dodaj znajomych i walczcie o puchar miesiąca.
@@ -22,12 +24,14 @@ Zobacz, kto jest na boisku lub placu zabaw, i zbieraj godziny na dworze.
 
 ## English
 
+**Open on your phone:** https://KtoGra.github.io/kto-na-dworze/
+
 See who's at the court or playground nearby and collect hours outdoors.
 
 **Kto na dworze** ("Who's Outside") is a map of sports courts, playgrounds, pump tracks and skateparks. See where people are playing right now and join them instead of staying in.
 
 - Find places near you and see which sports are played there.
-- Check how many people are there, no login needed.
+- See on the map how many people are at each court right now, no login needed.
 - Tap "I'm here" or let others know you're on your way.
 - Collect the hours you spend outdoors.
 - Add friends and compete for the monthly cup.
