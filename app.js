@@ -168,6 +168,7 @@ $('delY').onclick=async()=>{for(const p of['presence/'+uid,'reports/'+uid,'place
 
 function filters(){$('filters').innerHTML=Object.entries(T).map(([k,t])=>`<button class="chip" data-f="${k}" aria-pressed="${filt.has(k)}">${t.n}</button>`).join('')+`<button class="chip" data-f="on" aria-pressed="${onlyOn}">Ktoś jest teraz</button>`}
 $('filters').onclick=e=>{const f=e.target.dataset.f;if(!f)return;if(f==='on')onlyOn=!onlyOn;else filt.has(f)?filt.delete(f):filt.add(f);filters();pins();list();sums()};
+const exS=()=>{const o=$('demo').checked;$('exN').hidden=!(PUB&&o);$('exB').textContent=o?'Ukryj przykład':'Pokaż przykład';$('exB').setAttribute('aria-pressed',o)};if(PUB){$('demo').checked=false;$('demo').closest('label').hidden=true;$('exB').onclick=()=>{$('demo').checked=!$('demo').checked;exS();tick()};try{localStorage.removeItem('demo')}catch(e){}}
 try{if(localStorage.getItem('demo')==='0')$('demo').checked=false}catch(e){}$('demo').onchange=()=>{try{localStorage.setItem('demo',$('demo').checked?'1':'0')}catch(e){}tick()};
 let mode='Łączę…';function tick(){reidx();const n=cnt(live());$('privBtn').textContent=prof?'Mój profil':'Dołącz do gry';$('live').innerHTML=`<b>${os(n)}</b> na dworze${$('demo').checked?' (z przykładami)':''} · ${mode}`;pins();list();people();settle();hereBox();rank()}
 let want=null;$('list').innerHTML='<p style="padding:20px 0">Wczytuję miejsca…</p>';
