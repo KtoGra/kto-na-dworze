@@ -701,16 +701,16 @@ header h1{font-size:32px}#live{margin-inline-end:auto;color:var(--soft);font-siz
 #here{background:var(--ink);color:var(--bg);border-radius:14px;padding:14px 16px;display:grid;gap:9px}#here .sec{border-color:currentColor}
 </style>
 <main id="panel">
-<p id="tst" class="mute" hidden style="background:var(--field);border-radius:10px;padding:10px 14px"><b>Wersja testowa.</b> Twój profil i godziny są tylko w tej przeglądarce. Powiadomienia i znajomi jeszcze nie działają, ale możesz obejrzeć pokaz. <button id="abB" style="background:none;border:0;padding:0;min-height:32px;text-decoration:underline;font-weight:600;color:var(--ink)">O aplikacji / About</button><br><button id="exB" class="main" style="margin-top:10px">Zobacz pokaz dla dzieci i rodziców</button></p>
+<button id="zwin" type="button" aria-expanded="true"><i></i><span>Zwiń i pokaż całą mapę</span></button>
+<div id="tst" hidden><p class="mute"><b>Wersja testowa.</b> Znajomi i powiadomienia jeszcze nie działają.</p><div class="row"><button id="exB" class="sec">Zobacz pokaz</button><button id="abB" class="sec">O aplikacji</button></div></div>
 <section id="pok" hidden></section><div id="note" role="status" hidden></div>
 <div id="here" hidden></div>
-<div class="tabs" role="group" aria-label="Widok"><button data-t="list" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c-5-6-7-8.500-7-12a7 7 0 0 1 14 0c0 3.500-2 6-7 12z"/><circle cx="12" cy="9" r="2.500"/></svg>Miejsca</button><button data-t="rank" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 5H4c0 4 1 5 3.500 5.500M17 5h3c0 4-1 5-3.500 5.500M12 14v4M8 20h8"/></svg>Puchar i znajomi</button></div>
 <section id="listV"><button class="sec" id="near"><b id="nearT">Cała Warszawa</b><span>zmień</span></button><input id="q" type="search" placeholder="Szukaj miejsca lub dzielnicy" aria-label="Szukaj miejsca lub dzielnicy"><div id="list"></div>
 <p class="mute" style="padding:12px 0">Kółko z liczbą to grupa miejsc (niebieski: boiska, koralowy: place zabaw, zielony: pumptracki i skateparki), a żółta liczba przy ikonce to Twoi znajomi, którzy są tam teraz. Obcy ich nie widzą. Brakuje Twojego miejsca? Przybliż mapę i kliknij tam, gdzie ma być. Miejsca: © autorzy OpenStreetMap, licencja ODbL. <button id="privL" style="background:none;border:0;padding:0 4px;text-decoration:underline">Informacja o danych</button></p>
 </section>
 <section id="placeV" hidden></section>
 <section id="rankV" hidden><div id="my"></div><div id="join"></div><div id="cup"></div><div style="order:2"><div id="board"></div></div><div id="fr"></div></section>
-</main></div>
+</main><nav class="tabs" aria-label="Widok"><button data-t="list" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c-5-6-7-8.500-7-12a7 7 0 0 1 14 0c0 3.500-2 6-7 12z"/><circle cx="12" cy="9" r="2.500"/></svg>Mapa</button><button data-t="rank" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 5H4c0 4 1 5 3.500 5.500M17 5h3c0 4-1 5-3.500 5.500M12 14v4M8 20h8"/></svg>Puchar i znajomi</button></nav></div>
 <style>
 #push{position:absolute;z-index:6;top:10px;left:10px;right:10px;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;text-align:start;background:#fff;color:#1d2440;border:0;border-radius:16px;padding:12px 14px;box-shadow:0 4px 18px #0007;animation:psh .35s ease-out}
 #push img{width:40px;height:40px;border-radius:10px;display:block}#push b{display:block}@keyframes psh{from{transform:translateY(-120%)}}
@@ -765,6 +765,19 @@ dialog{border-radius:26px}.pub .phone.rodzic{background:var(--main)}
 @media(min-width:761px) and (min-height:521px){.pub{background:#e6ecfb}.pub #desk{color:#1d2440}.pub #app{box-shadow:0 12px 50px #1d244030}.pub header h1{font-size:23px}}
 @media(max-width:760px),(min-height:521px){.pub #panel{position:relative;z-index:2;margin-top:-24px;border-top:0;border-radius:26px 26px 0 0;background:var(--bg);box-shadow:0 -4px 20px #1d244024;padding-top:18px}.pub #map .leaflet-bottom{bottom:24px}.pub #exN{bottom:48px!important}}
 #filters [data-f]:not([data-f=on])::before{display:none}#filters img{width:28px;height:28px;border-radius:50%;margin:-4px 0 -4px -7px;display:block}#filters .chip[aria-pressed=false] img{filter:grayscale(1);opacity:.55}.tabs button{display:flex;align-items:center;justify-content:center;gap:7px}.tabs svg{width:20px;height:20px;flex:none;pointer-events:none}
+#tst{background:var(--field);padding:12px 14px;display:grid;gap:9px}#tst .sec{min-height:44px;padding:7px 14px}
+.pub .tabs{background:var(--bg);border-top:1px solid var(--line);border-radius:0;padding:4px 10px calc(4px + env(safe-area-inset-bottom));grid-column:1/-1;position:relative;z-index:3}
+.pub .tabs button{flex-direction:column;gap:1px;font-size:13px;min-height:52px;color:var(--soft);box-shadow:none;background:none}.pub .tabs svg{width:24px;height:24px}.pub .tabs [aria-pressed=true]{color:var(--main);background:none;box-shadow:none}
+#zwin{display:none}#app{grid-template-rows:auto minmax(0,1fr) auto}
+.vrank #tst,.vplace #tst{display:none}.vrank #panel{z-index:4!important}
+.pkon #zwin{display:none!important}
+@media(max-width:760px),(min-height:521px){
+.pub #app{grid-template:auto minmax(200px,48%) minmax(0,1fr) auto/minmax(0,1fr)}
+.pub:not(.pkon) #panel{padding-top:0;transition:none}
+.pub:not(.vrank) #zwin{display:grid;justify-items:center;gap:5px;position:sticky;top:0;z-index:3;background:var(--bg);border:0;margin:0 -16px;padding:9px 0 7px;font-size:13px;font-weight:600;color:var(--soft);touch-action:none}#zwin i{width:44px;height:5px;border-radius:3px;background:var(--line)}#zwin *{pointer-events:none}
+.pub.zw:not(.vrank):not(.pkon) #app{grid-template-rows:auto minmax(0,1fr) 38px auto}.pub.zw:not(.vrank):not(.pkon) #panel{overflow:hidden;padding-bottom:0}.pub.zw:not(.vrank):not(.pkon) #panel>:not(#zwin){visibility:hidden}
+.pub.vrank #panel{grid-row:2/4;grid-column:1;margin-top:0;border-radius:0;box-shadow:none;padding-top:8px}.pub.vrank #mapbox{visibility:hidden;grid-row:2/3;grid-column:1}.pub.vrank .tabs{grid-row:4}
+.pkon #app{grid-template-rows:auto minmax(170px,40%) minmax(0,1fr)!important}}
 </style>
 <dialog id="wh"><div class="st"><div class="hero" aria-hidden="true"><span style="background-image:url(icons/b01.svg)"></span><span style="background-image:url(icons/z.svg)"></span><span style="background-image:url(icons/pump.svg)"></span></div><h2>Co jest blisko Ciebie?</h2>
 <div id="gpsB" class="st" hidden><p>Pokażemy najbliższe boiska, place zabaw i pumptracki z odległością. Dokładnego położenia nigdzie nie wysyłamy i nie pokazujemy go innym.</p><button class="main" id="gps">Użyj mojej lokalizacji</button><p id="gpsE" role="status" hidden></p></div>
@@ -793,4 +806,4 @@ dialog{border-radius:26px}.pub .phone.rodzic{background:var(--main)}
 <li><b>Twoje prawa:</b> dostęp, poprawienie, usunięcie, ograniczenie, przeniesienie, wycofanie zgody oraz skarga do Prezesa UODO.</li></ul>
 <button class="main" id="pvX">Zamknij</button></div></dialog>
 <script src="lib.js?v=654666b1"></script>
-<script src="app.js?v=2ea7009e"></script></body></html>
+<script src="app.js?v=34795645"></script></body></html>
