@@ -8,19 +8,19 @@
 
 **Otwórz na telefonie:** https://KtoGra.github.io/kto-na-dworze/
 
-Zobacz, kto jest na boisku lub placu zabaw, i zbieraj godziny na dworze.
+Mapa boisk i placów zabaw dla dzieci w wieku 10–12 lat i ich rodziców.
 
-**Kto na dworze** to mapa boisk, placów zabaw, pumptracków i skateparków. Sprawdzisz na niej, gdzie ktoś teraz gra, i dołączysz, zamiast siedzieć w domu.
+**Kto na dworze** to mapa boisk, placów zabaw, pumptracków i skateparków. Docelowo powie dziecku, że znajomy idzie na dwór albo jest w pobliżu, żeby łatwiej było dołączyć.
 
 - Znajdź miejsca w pobliżu i zobacz, w co się tam gra.
-- Zobacz na mapie, ile osób jest teraz na danym boisku. Bez logowania.
-- Zaznacz „Jestem tutaj” albo daj znać, że idziesz.
+- Znajomych dodaje się kodem, a zatwierdzają ich rodzice obu stron (na razie pokaz).
+- Zaznacz „Jestem tutaj” albo daj znać znajomym, że idziesz (na razie pokaz).
 - Zbieraj godziny spędzone na dworze.
 - Dodaj znajomych i walczcie o puchar miesiąca.
 
-**Prywatność.** Sam decydujesz, kiedy Cię widać, a obecność znika z mapy o ustawionej godzinie. Lokalizacji nie zapisujemy. Za osoby poniżej 16 lat obecność zaznacza rodzic.
+**Prywatność.** Obcy widzą tylko miejsca, nigdy osoby ani ich liczbę. Lokalizacji nie zapisujemy. Konto dziecka poniżej 16 lat będzie zakładał rodzic.
 
-> **To wersja testowa.** Obejmuje całą Polskę. Prawdziwych graczy jeszcze nie ma (przycisk „Pokaż przykład” włącza wymyślonych), a profil i godziny zapisują się tylko w Twojej przeglądarce. Obecność innych na żywo, znajomi i wspólny puchar zaczną działać po podłączeniu bazy danych.
+**To wersja testowa.** Obejmuje całą Polskę. Konto rodzica, znajomi i powiadomienia to na razie pokaz na wymyślonych osobach (przycisk „Zobacz pokaz dla dzieci i rodziców”). Profil i godziny zapisują się tylko w Twojej przeglądarce.
 
 ### Przetestuj i oceń
 
@@ -30,19 +30,19 @@ Szukam osób do testów. Otwórz aplikację na telefonie i napisz, co działa, a
 
 **Open on your phone:** https://KtoGra.github.io/kto-na-dworze/
 
-See who's at the court or playground nearby and collect hours outdoors.
+A map of courts and playgrounds for children aged 10–12 and their parents.
 
-**Kto na dworze** ("Who's Outside") is a map of sports courts, playgrounds, pump tracks and skateparks. See where people are playing right now and join them instead of staying in.
+**Kto na dworze** ("Who's Outside") is a map of sports courts, playgrounds, pump tracks and skateparks. It will let a child know when a friend is going outside or is nearby.
 
 - Find places near you and see which sports are played there.
-- See on the map how many people are at each court right now, no login needed.
+- Friends are added by code and approved by both children's parents (demo for now).
 - Tap "I'm here" or let others know you're on your way.
 - Collect the hours you spend outdoors.
 - Add friends and compete for the monthly cup.
 
-**Privacy.** You decide when you're visible, and your check-in disappears from the map at the time you set. We don't store your location. For anyone under 16, a parent checks in for them.
+**Privacy.** Strangers see places only, never people or how many there are. We don't store your location. For anyone under 16, a parent will create the account.
 
-> **This is a test version.** It covers all of Poland. The app is in Polish. There are no real players yet (the "Pokaż przykład" button shows made-up ones), and your profile and hours are saved only in your browser. Live presence, friends and the shared cup will work once a database is connected.
+**This is a test version.** It covers all of Poland. The app is in Polish. Parent accounts, friends and notifications are a demo with made-up people. Your profile and hours are saved only in your browser.
 
 Bezpieczeństwo i prywatność / Security and privacy: [BEZPIECZENSTWO.md](BEZPIECZENSTWO.md)
 

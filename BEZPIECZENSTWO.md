@@ -19,7 +19,10 @@
 - [ ] Umowa powierzenia danych z dostawcą bazy, serwer w Unii Europejskiej
 - [ ] Logowanie linkiem z e-maila lub przez Google, bez własnych haseł w aplikacji
 - [ ] Potwierdzenie zgody rodzica dla osób poniżej 16 lat
-- [ ] Reguły dostępu w bazie: każdy zapisuje tylko swoje dane, gość nie dostaje pseudonimów
+- [ ] Reguły dostępu w bazie: każdy zapisuje tylko swoje dane, a obecność dostają wyłącznie znajomi zatwierdzeni przez rodziców obu stron. Obcy i gość nie dostają nic, także liczby osób
+- [ ] Powiadomienia wysyła serwer, tylko do zatwierdzonych znajomych i rodzica, z ciszą nocną
+- [ ] Pseudonimy z listy, bez wyszukiwarki dzieci, bez czatu i zdjęć
+- [ ] „Blisko” liczone od okolicy ustawionej przez rodzica, bez śledzenia telefonu dziecka
 - [ ] W kodzie tylko klucz publiczny. Klucz administracyjny wyłącznie na serwerze, nigdy w repozytorium
 - [ ] Klucz map (jeśli będzie) ograniczony do adresu strony i z limitem kosztów
 - [ ] Limity prób logowania i zapisów, sprawdzanie czasu po stronie serwera
