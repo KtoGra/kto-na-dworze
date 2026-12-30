@@ -1,4 +1,4 @@
-<img src="icons/b01.webp" width="96" alt=""> <img src="icons/z.webp" width="96" alt=""> <img src="icons/pump.webp" width="96" alt=""> <img src="icons/cup.webp" width="96" alt="">
+<img src="icons/b01.svg" width="96" alt=""> <img src="icons/z.svg" width="96" alt=""> <img src="icons/pump.svg" width="96" alt=""> <img src="icons/cup.svg" width="96" alt="">
 
 # Kto na dworze
 
@@ -6,7 +6,7 @@
 
 ## Polski
 
-**Otwórz na telefonie:** https://KtoGra.github.io/kto-na-dworze/
+**Otwórz na telefonie:** https://ktogra.github.io/kto-na-dworze/
 
 Mapa boisk i placów zabaw dla dzieci w wieku 10–12 lat i ich rodziców.
 
@@ -20,7 +20,7 @@ Mapa boisk i placów zabaw dla dzieci w wieku 10–12 lat i ich rodziców.
 
 **Prywatność.** Obcy widzą tylko miejsca, nigdy osoby ani ich liczbę. Lokalizacji nie zapisujemy. Konto dziecka poniżej 16 lat będzie zakładał rodzic.
 
-**To wersja testowa.** Obejmuje całą Polskę. Konto rodzica, znajomi i powiadomienia to na razie pokaz na wymyślonych osobach (przycisk „Zobacz pokaz dla dzieci i rodziców”). Profil i godziny zapisują się tylko w Twojej przeglądarce.
+**To wersja testowa.** Obejmuje całą Polskę. Konto rodzica, znajomi i powiadomienia to na razie pokaz na wymyślonych osobach (przycisk „Zobacz pokaz”). Profil i godziny zapisują się tylko w Twojej przeglądarce.
 
 ### Przetestuj i oceń
 
@@ -28,7 +28,7 @@ Szukam osób do testów. Otwórz aplikację na telefonie i napisz, co działa, a
 
 ## English
 
-**Open on your phone:** https://KtoGra.github.io/kto-na-dworze/
+**Open on your phone:** https://ktogra.github.io/kto-na-dworze/
 
 A map of courts and playgrounds for children aged 10–12 and their parents.
 
