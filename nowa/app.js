@@ -171,24 +171,25 @@ $('delY').onclick=async()=>{for(const p of['presence/'+uid,'reports/'+uid,'place
 function filters(){$('filters').innerHTML=Object.entries(T).map(([k,t])=>`<button class="chip" data-f="${k}" aria-pressed="${filt.has(k)}"><img src="icons/${({b:'b1',z:'z',p:'pump'})[k]}.svg" alt="">${t.n}</button>`).join('')+`<button class="chip" data-f="on" aria-pressed="${onlyOn}">Są znajomi</button>`}
 $('filters').onclick=e=>{const f=e.target.closest('[data-f]')?.dataset.f;if(!f)return;if(f==='on')onlyOn=!onlyOn;else filt.has(f)?filt.delete(f):filt.add(f);filters();pins();list();sums()};
 /* Pokaz dla dzieci 10–12 lat i rodziców: wymyślone osoby, stan tylko w pamięci, nic się nie zapisuje i nie wysyła */
-const PA='Zwinny Żubr 27',PB='Wesoły Jeż 14',PNK=['Szybki Ryś 52','Dziki Sokół 38','Sprytny Wilk 71'];
+const PA='Kuba',PB='Zwinny Żubr';
 const pkP=(id,nick,o)=>({id,place:PK.p.id,nick,act:acts(PK.p)[0],who:0,eta:0,until:PK.t+90*mn,...o});
 const pkLive=()=>PK.i===2?[pkP('pa',PA),pkP('pb',PB)]:[];
 const pkRow=()=>pkLive().map(x=>`<div class="per"><span><b>${esc(x.nick)}</b> <span class="mute">${x.eta?'w drodze, będzie ok. '+hm(x.eta):'na miejscu, do '+hm(x.until)}</span></span></div>`).join('');
 const pkPl=()=>`<div class="pl t${PK.p.t}" style="grid-template-columns:50px minmax(0,1fr)"><span class="ic">${ico(PK.p)}</span><span><b>${esc(PK.p.n)}</b><span class="mute">${esc(PK.p.d||'')}</span></span></div>`;
 const STEP=[
-()=>({r:'rodzic',h:'Zakładasz konto dziecku',b:`<p>Wybierasz pseudonim z listy. Nazwiska nikt nie podaje.</p><div class="row">${PNK.map(n=>`<button class="chip" data-n="${n}" aria-pressed="${PK.nick===n}">${n}</button>`).join('')}</div>`,m:'Dalej'}),
-()=>({r:'rodzic',h:'Zatwierdzasz znajomych',push:['Prośba o znajomość',PA+' chce dodać: '+PK.nick],b:'<p>Dziecko widzi tylko tych, których znasz i zatwierdzisz.</p>',m:'Znam, zatwierdź'}),
+()=>({r:'rodzic',h:'Zakładasz konto dziecku',b:`<label>Pseudonim albo imię dziecka<input type="text" id="pkN" maxlength="14" autocomplete="off" placeholder="np. Kuba albo Szybki Ryś" value="${esc(PK.nick)}" style="margin-top:6px;letter-spacing:0"></label><p class="mute">Bez nazwiska. Zobaczą je tylko znajomi, których zatwierdzisz.</p>`,m:'Dalej'}),
+()=>({r:'rodzic',h:'Zatwierdzasz znajomych',push:['Prośba o znajomość',PA+' chce dodać: '+(PK.nick.trim()||'Szybki Ryś')],b:'<p>Dziecko widzi tylko tych, których znasz i zatwierdzisz.</p>',m:'Znam, zatwierdź'}),
 ()=>({r:'dziecko',h:'Dziecko widzi, że koledzy są na dworze',push:['2 znajomych jest na dworze',PK.p.n],b:`${pkPl()}${pkRow()}<p class="mute">Każdy znika z mapy sam, o ustawionej godzinie.</p>`,m:'Dalej'}),
 ()=>({r:'obcy',h:'Obcy nie widzi nikogo',b:'<p>To samo boisko w tej samej chwili. Ktoś spoza znajomych widzi tylko miejsce.</p>',m:'Zakończ pokaz'})];
 const RN={rodzic:'Telefon rodzica',dziecko:'Telefon dziecka',obcy:'Telefon obcej osoby'};
 function pkDraw(){const s=STEP[PK.i]();$('pok').innerHTML=`<div class="top"><span class="phone ${s.r}">${RN[s.r]}</span><button id="pkX">Wyjdź z pokazu</button></div><div class="bar" role="img" aria-label="Krok ${PK.i+1} z ${STEP.length}"><i style="width:${(PK.i+1)/STEP.length*100}%"></i></div><h2 tabindex="-1">${esc(s.h)}</h2>${s.b}<button class="main" id="pkM">${s.m}</button>${PK.i?'<button class="sec" id="pkB">Wstecz</button>':''}`;
 const p=$('push');p.hidden=true;if(s.push){p.innerHTML=`<img src="icons/app-192.png" alt=""><span><b>${esc(s.push[0])}</b>${esc(s.push[1])}</span>`;p.offsetWidth;p.hidden=false}$('panel').scrollTop=0;tick()}
 async function pkStart(){if(PK)return;$('exB').disabled=true;try{if(!IX)return note('Mapa jeszcze się wczytuje. Spróbuj za chwilę.');for(const d of['wh','ob','ab'])if($(d).open)$(d).close();after=null;if(!zoomIn())map.setView([52.2175,21.034],14,{animate:false});await view_();let p=P.length&&(spot('b','pokaz')||spot('z','pokaz'));if(!p){map.setView([52.2175,21.034],14,{animate:false});await view_();spot.m={};p=P.length&&spot('b','pokaz')}if(!p)return note('Nie udało się wczytać mapy. Spróbuj jeszcze raz.');
-if(sel)close_();PK={i:0,p,t:now(),nick:PNK[0]};zw(false);view('list');document.body.classList.add('pkon');$('pok').hidden=false;$('exN').hidden=false;pkDraw();map.invalidateSize();map.setView([p.y,p.x],16,{animate:false})}finally{$('exB').disabled=false}}
+if(sel)close_();PK={i:0,p,t:now(),nick:''};zw(false);view('list');document.body.classList.add('pkon');$('pok').hidden=false;$('exN').hidden=false;pkDraw();map.invalidateSize();map.setView([p.y,p.x],16,{animate:false})}finally{$('exB').disabled=false}}
 function pkEnd(){PK=null;document.body.classList.remove('pkon');$('pok').hidden=$('push').hidden=$('exN').hidden=true;$('pok').innerHTML='';view('list');tick();$('panel').scrollTop=0}
 $('exB').onclick=$('youngP').onclick=pkStart;$('push').onclick=()=>$('push').hidden=true;
-$('pok').onclick=e=>{const b=e.target.closest('button');if(!b||!PK)return;if(b.id==='pkX')return pkEnd();if(b.dataset.n)PK.nick=b.dataset.n;else if(b.id==='pkB')PK.i--;else if(b.id==='pkM'){if(PK.i===STEP.length-1)return pkEnd();else PK.i++}else return;pkDraw();if(!b.dataset.n)$('pok').querySelector('h2').focus({preventScroll:true})};
+$('pok').oninput=e=>{if(e.target.id==='pkN')PK.nick=e.target.value};
+$('pok').onclick=e=>{const b=e.target.closest('button');if(!b||!PK)return;if(b.id==='pkX')return pkEnd();if(b.id==='pkB')PK.i--;else if(b.id==='pkM'){if(PK.i===STEP.length-1)return pkEnd();else PK.i++}else return;pkDraw();$('pok').querySelector('h2').focus({preventScroll:true})};
 try{localStorage.removeItem('demo')}catch(e){}
 let mode='Łączę…';function tick(){reidx();const n=cnt(live());$('privBtn').textContent=prof?'Mój profil':'Dołącz do gry';$('live').innerHTML=PK?'Pokaz na wymyślonych osobach':`Znajomi na dworze: <b>${n-cnt(real.filter(x=>x.id===uid&&x.until>now()))}</b> · ${mode}`;pins();list();people();settle();hereBox();rank()}
 let want=null;$('list').innerHTML='<p style="padding:20px 0">Wczytuję miejsca…</p>';
