@@ -1,6 +1,6 @@
 <img src="icons/b01.svg" width="96" alt=""> <img src="icons/z.svg" width="96" alt=""> <img src="icons/pump.svg" width="96" alt=""> <img src="icons/cup.svg" width="96" alt="">
 
-# Kto na dworze
+# Podwórko – kto na dworze?
 
 **[Polski](#polski) | [English](#english)**
 
@@ -10,7 +10,7 @@
 
 Mapa boisk i placów zabaw dla dzieci w wieku 10–12 lat i ich rodziców.
 
-**Kto na dworze** to mapa boisk, placów zabaw, pumptracków i skateparków. Docelowo powie dziecku, że znajomy idzie na dwór albo jest w pobliżu, żeby łatwiej było dołączyć.
+**Podwórko** to mapa boisk, placów zabaw, pumptracków i skateparków. Docelowo powie dziecku, że znajomy idzie na dwór albo jest w pobliżu, żeby łatwiej było dołączyć.
 
 - Znajdź miejsca w pobliżu i zobacz, w co się tam gra.
 - Znajomych dodaje się kodem, a zatwierdzają ich rodzice obu stron (na razie pokaz).
@@ -32,7 +32,7 @@ Szukam osób do testów. Otwórz aplikację na telefonie i napisz, co działa, a
 
 A map of courts and playgrounds for children aged 10–12 and their parents.
 
-**Kto na dworze** ("Who's Outside") is a map of sports courts, playgrounds, pump tracks and skateparks. It will let a child know when a friend is going outside or is nearby.
+**Podwórko** ("The Yard") is a map of sports courts, playgrounds, pump tracks and skateparks. It will let a child know when a friend is going outside or is nearby.
 
 - Find places near you and see which sports are played there.
 - Friends are added by code and approved by both children's parents (demo for now).
